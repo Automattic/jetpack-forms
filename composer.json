@@ -12,7 +12,7 @@
 		"automattic/jetpack-device-detection": "^4.0.1",
 		"automattic/jetpack-external-connections": "^0.2.14-alpha",
 		"automattic/jetpack-jwt": "^0.3.2",
-		"automattic/jetpack-logo": "^4.0.2",
+		"automattic/jetpack-logo": "^4.0.3-alpha",
 		"automattic/jetpack-menu-badges": "^0.2.5",
 		"automattic/jetpack-plans": "^0.17.0-alpha",
 		"automattic/jetpack-status": "^7.1.4-alpha",
