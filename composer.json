@@ -6,18 +6,18 @@
 	"require": {
 		"php": ">=7.4",
 		"automattic/jetpack-blocks": "^4.0.2",
-		"automattic/jetpack-assets": "^5.0.26",
+		"automattic/jetpack-assets": "^5.0.27-alpha",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.4",
 		"automattic/jetpack-connection": "^9.24.0-alpha",
 		"automattic/jetpack-device-detection": "^4.0.1",
-		"automattic/jetpack-external-connections": "^0.2.14",
+		"automattic/jetpack-external-connections": "^0.2.15-alpha",
 		"automattic/jetpack-jwt": "^0.3.2",
 		"automattic/jetpack-logo": "^4.0.4-alpha",
 		"automattic/jetpack-menu-badges": "^0.2.5",
 		"automattic/jetpack-plans": "^0.17.0",
 		"automattic/jetpack-status": "^7.1.4",
 		"automattic/jetpack-sync": "^5.9.3-alpha",
-		"automattic/jetpack-admin-ui": "^0.18.2",
+		"automattic/jetpack-admin-ui": "^0.18.3-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.2"
 	},
 	"require-dev": {
