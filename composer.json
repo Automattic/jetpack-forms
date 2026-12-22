@@ -8,7 +8,7 @@
 		"automattic/jetpack-admin-ui": "^0.18.4-alpha",
 		"automattic/jetpack-assets": "^5.0.28-alpha",
 		"automattic/jetpack-blocks": "^4.0.3-alpha",
-		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-connection": "^9.25.0-alpha",
 		"automattic/jetpack-device-detection": "^4.0.2-alpha",
 		"automattic/jetpack-external-connections": "^0.2.16-alpha",
 		"automattic/jetpack-jwt": "^0.3.3-alpha",
