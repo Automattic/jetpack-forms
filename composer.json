@@ -1,40 +1,60 @@
 {
 	"name": "automattic/jetpack-forms",
 	"description": "Jetpack Forms",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-blocks": "^4.0.2",
-		"automattic/jetpack-assets": "^5.0.27",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.5",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/jetpack-device-detection": "^4.0.1",
-		"automattic/jetpack-external-connections": "^0.2.15",
-		"automattic/jetpack-jwt": "^0.3.2",
-		"automattic/jetpack-logo": "^4.0.4",
-		"automattic/jetpack-menu-badges": "^0.2.5",
-		"automattic/jetpack-plans": "^0.17.0",
-		"automattic/jetpack-status": "^7.1.4",
-		"automattic/jetpack-sync": "^5.9.3",
-		"automattic/jetpack-admin-ui": "^0.18.3",
-		"automattic/jetpack-wp-abilities": "^0.3.2"
+		"automattic/jetpack-admin-ui": "^0.18.4-alpha",
+		"automattic/jetpack-assets": "^5.0.28-alpha",
+		"automattic/jetpack-blocks": "^4.0.3-alpha",
+		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-device-detection": "^4.0.2-alpha",
+		"automattic/jetpack-external-connections": "^0.2.16-alpha",
+		"automattic/jetpack-jwt": "^0.3.3-alpha",
+		"automattic/jetpack-logo": "^4.0.5-alpha",
+		"automattic/jetpack-menu-badges": "^0.2.6-alpha",
+		"automattic/jetpack-plans": "^0.17.1-alpha",
+		"automattic/jetpack-status": "^7.1.5-alpha",
+		"automattic/jetpack-sync": "^5.9.4-alpha",
+		"automattic/jetpack-wp-abilities": "^0.3.3-alpha",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.6-alpha"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/phpunit-select-config": "^1.0.12",
-		"automattic/wp-feature-api": "@dev"
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/wp-feature-api": "@dev",
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
 		"classmap": [
 			"src/"
 		]
 	},
+	"extra": {
+		"branch-alias": {
+			"dev-trunk": "8.6.x-dev"
+		},
+		"changelogger": {
+			"link-template": "https://github.com/automattic/jetpack-forms/compare/v${old}...v${new}"
+		},
+		"mirror-repo": "Automattic/jetpack-forms",
+		"textdomain": "jetpack-forms",
+		"version-constants": {
+			"::PACKAGE_VERSION": "src/class-jetpack-forms.php"
+		}
+	},
 	"scripts": {
+		"build-development": [
+			"pnpm run build"
+		],
+		"build-production": [
+			"pnpm run build-production"
+		],
 		"phpunit": [
 			"phpunit-select-config phpunit.#.xml.dist --colors=always"
 		],
@@ -42,30 +62,9 @@
 		"test-js-coverage": "pnpm run test-coverage",
 		"test-php": "@composer phpunit",
 		"test-php-coverage": "php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\"",
-		"build-production": [
-			"pnpm run build-production"
-		],
-		"build-development": [
-			"pnpm run build"
-		],
 		"watch": [
 			"Composer\\Config::disableProcessTimeout",
 			"pnpm run watch"
 		]
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
-	"extra": {
-		"mirror-repo": "Automattic/jetpack-forms",
-		"changelogger": {
-			"link-template": "https://github.com/automattic/jetpack-forms/compare/v${old}...v${new}"
-		},
-		"branch-alias": {
-			"dev-trunk": "8.6.x-dev"
-		},
-		"textdomain": "jetpack-forms",
-		"version-constants": {
-			"::PACKAGE_VERSION": "src/class-jetpack-forms.php"
-		}
 	}
 }
