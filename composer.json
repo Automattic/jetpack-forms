@@ -14,7 +14,7 @@
 		"automattic/jetpack-jwt": "^0.3.3-alpha",
 		"automattic/jetpack-logo": "^4.0.5-alpha",
 		"automattic/jetpack-menu-badges": "^0.2.6-alpha",
-		"automattic/jetpack-plans": "^0.17.1-alpha",
+		"automattic/jetpack-plans": "^0.17.2-alpha",
 		"automattic/jetpack-status": "^7.1.5-alpha",
 		"automattic/jetpack-sync": "^5.9.4-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.3-alpha",
