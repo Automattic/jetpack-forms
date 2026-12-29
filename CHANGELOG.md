@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
+- Format the push notification recipient count with locale-aware number separators.
 - Forms: Format file, recipient, and form counts with locale-aware number separators.
 
 ## [8.6.3] - 2026-12-28
