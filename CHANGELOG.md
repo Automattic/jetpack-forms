@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Forms: Format file, recipient, and form counts with locale-aware number separators.
+
 ## [8.6.3] - 2026-12-28
 ### Changed
 - Update package dependencies. [#56456]
