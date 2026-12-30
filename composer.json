@@ -16,7 +16,7 @@
 		"automattic/jetpack-menu-badges": "^0.2.6",
 		"automattic/jetpack-plans": "^0.17.2",
 		"automattic/jetpack-status": "^7.1.5",
-		"automattic/jetpack-sync": "^5.9.4",
+		"automattic/jetpack-sync": "^5.9.5-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.3",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.6"
 	},
